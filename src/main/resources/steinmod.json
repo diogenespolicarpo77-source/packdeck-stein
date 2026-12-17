@@ -1,0 +1,9 @@
+{
+  "id": "packdeck",
+  "name": "PackDeck",
+  "version": "1.0.0",
+  "author": "Diogenes",
+  "description": "Modern resource pack manager with folders, profiles, sorting, drag-and-drop and quick actions directly inside the Resource Packs screen.",
+  "entry": "dev.xavier.packdeck.PackDeckMod",
+  "loader": "0.2.0"
+}
